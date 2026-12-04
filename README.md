@@ -3,6 +3,7 @@ Terminal Emulators
 
 ### Android
 - [Android Terminal](https://source.android.com/docs/whatsnew/android-16-release#virtualization) - A built-in system app for running a Linux development environment within a virtual machine on Android.
+- [fterm](https://github.com/CrashedSystem/fterm) - A Windows Terminal-style front-end for an existing Termux shell on Android, with visible tabs, themes, bundled fonts and session restore. [https://crashedsystem.me/fterm/](https://crashedsystem.me/fterm/)
 - [Mobile SSH](https://mobile-ssh.github.io/) - A focused SSH, SFTP, and terminal client for Android with multi-session terminals, a tmux manager, Eternal Terminal resilient sessions, and dual-pane file transfer.
 - [TermRover](https://termrover.sh/) - A mobile terminal built to make working with tmux, Herdr, and coding agents feel great on a phone.
 - [Termux](https://termux.com/) - Termux is an Android terminal emulator and Linux environment app that works directly with no rooting or setup required.
