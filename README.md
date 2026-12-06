@@ -19,6 +19,7 @@ Terminal Emulators
 - [Mobile SSH](https://mobile-ssh.github.io/) - A focused SSH, SFTP, and terminal client for iPhone and iPad with multi-session terminals, a tmux manager, Eternal Terminal resilient sessions, and dual-pane file transfer.
 - [Muxly](https://muxly.sh/) - Terminal for iPhone and iPad built around tmux control mode, turning tmux windows into native tabs and making tmux painless.
 - [Onepilot](https://onepilotapp.com) - An iOS terminal emulator with SSH client, designed for running Claude Code, Codex, and other CLI tools on remote servers. [https://onepilotapp.com](https://onepilotapp.com)
+- [ShiftStage](https://apps.apple.com/app/id6816063391) - Native iPhone and iPad terminal (real PTY) into your own Mac through a small macOS agent, with a chat view and approval buttons for AI coding CLIs such as Claude Code, Codex and Gemini CLI, plus files, git and processes. [https://shiftstage.app](https://shiftstage.app/r/awesome-terminals)
 - [TermRover](https://termrover.sh/) - A mobile terminal built to make working with tmux, Herdr, and coding agents feel great on a phone.
 - [Yetty](https://github.com/zokrezyl/yetty) - New generation terminal with remote graphics, remote GUI, rich scrolling buffer, plots, diagrams, etc.
 
