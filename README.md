@@ -96,6 +96,7 @@ Terminal Emulators
 - [jebi](https://github.com/jebi-sh/jebi) - jebi is a modern terminal emulator for Mac with built-in local AI.
 - [Kaku](https://github.com/tw93/Kaku) - An AI-friendly Mac terminal with sensible defaults, ready out of the box, built on WezTerm. [https://kaku.fun](https://kaku.fun)
 - [Kitty](https://github.com/kovidgoyal/kitty) - A cross-platform, fast, feature full, GPU based terminal emulator
+- [lpm](https://github.com/gug007/lpm) - A desktop app with a built-in terminal for running AI coding agents (Claude Code, Codex, Gemini CLI, Cursor CLI, OpenCode) next to a project's dev servers, with a sidebar showing which agent needs input and a git worktree or project copy per agent. [https://lpm.cx](https://lpm.cx)
 - [MOLTamp](https://moltamp.com/) - A skinnable cockpit shell that wraps AI terminal agents (Claude Code, Codex CLI, Gemini CLI, Aider, Cursor CLI) in a themeable UI with widgets, audio visualizers, and a community marketplace.
 - [MacTerm](https://www.macterm.net/) - Powerful replacement for macOS Terminal, supporting 24-bit color, standard graphics protocols and iTerm2 image sequences and color schemes.
 - [Mosh](https://github.com/mobile-shell/mosh) - Mobile Shell.
