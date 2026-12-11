@@ -339,6 +339,7 @@ Terminal Emulators
  - [mycli](https://github.com/dbcli/mycli) - A Terminal Client for MySQL with AutoCompletion and Syntax Highlighting. [http://mycli.net](http://mycli.net)
  - [outrun](https://github.com/Overv/outrun) - Execute a local command using the processing power of another Linux machine.
  - [passtui](https://github.com/fjmoralesp/passtui) The terminal user interface for [pass](https://www.passwordstore.org/), the standard unix password manager
+ - [Pentool](https://github.com/DrXOps/pentool) - Terminal UI for web security testing: intercepting proxy, repeater, intruder, vulnerability scanner and reconnaissance. [https://pentool.pro](https://pentool.pro)
  - [present](https://github.com/vinayak-mehta/present) - A terminal-based presentation tool with colors and effects. [https://present.readthedocs.io/en/latest/](https://present.readthedocs.io/en/latest/)
  - [py](https://github.com/Russell91/pythonpy) - the swiss army knife of the command line.
  - [ranger](https://github.com/ranger/ranger) - A VIM-inspired filemanager for the console [https://ranger.github.io/](https://ranger.github.io/)
