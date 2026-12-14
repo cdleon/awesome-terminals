@@ -26,6 +26,7 @@ Terminal Emulators
 - [Alacritty](https://github.com/jwilm/alacritty) - A cross-platform, GPU-accelerated terminal emulator.
 - [Alef](https://github.com/almodhfer/alef-term) - An Arabic-first terminal emulator written in Rust: joined letters, right-to-left layout and mixed Arabic/English lines rendered correctly, with GPU acceleration.
 - [Bobcat](https://github.com/ismail-yilmaz/Bobcat) - A modern, feature-rich, cross-platform terminal emulator built with U++ framework.
+- [CodeShellManager](https://github.com/umage-ai/CodeShellManager) - A GPU-rendered, cross-platform terminal in Rust for running many AI coding agents (Claude Code, Codex, Gemini CLI) and shells side by side, with local, SSH and WSL sessions and full-text search across all output. [https://umage.ai/products/code-shell-manager/](https://umage.ai/products/code-shell-manager/)
 - [Contour](https://contour-terminal.org/) - is a modern, actually fast, modal terminal emulator. It aims to be the daily driver of power users looking for modern terminal features.
 - [eDEX-UI](https://github.com/GitSquared/edex-ui) - **[DEPRECATED]** A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support.
 - [electerm](https://github.com/electerm/electerm) - Terminal / ssh / sftp / ftp / telnet / serialport / RDP / VNC / Spice client(linux, mac, win). [https://electerm.org/](https://electerm.org/)
@@ -80,6 +81,7 @@ Terminal Emulators
 - [Alef](https://github.com/almodhfer/alef-term) - An Arabic-first terminal emulator written in Rust: joined letters, right-to-left layout and mixed Arabic/English lines rendered correctly, with GPU acceleration.
 - [Bobcat](https://github.com/ismail-yilmaz/Bobcat) - A modern, feature-rich, cross-platform terminal emulator built with U++ framework.
 - Cathode - **[DEPRECATED]** VINTAGE TERMINAL.
+- [CodeShellManager](https://github.com/umage-ai/CodeShellManager) - A GPU-rendered, cross-platform terminal in Rust for running many AI coding agents (Claude Code, Codex, Gemini CLI) and shells side by side, with local, SSH and WSL sessions and full-text search across all output. [https://umage.ai/products/code-shell-manager/](https://umage.ai/products/code-shell-manager/)
 - [Conterm](https://github.com/mahdiarfrm/conterm) - A modern macOS terminal built on libghostty, with Liquid Glass chrome, splittable panes, tab groups, and a command palette.
 - [Contour](https://contour-terminal.org/) - is a modern, actually fast, modal terminal emulator. It aims to be the daily driver of power users looking for modern terminal features.
 - [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) - A good looking terminal emulator which mimics the old cathode display.
@@ -133,6 +135,7 @@ Terminal Emulators
 - [Alacritty](https://github.com/jwilm/alacritty) - A cross-platform, GPU-accelerated terminal emulator.
 - [Bobcat](https://github.com/ismail-yilmaz/Bobcat) - A modern, feature-rich, cross-platform terminal emulator built with U++ framework.
 - [Cmder](https://github.com/cmderdev/cmder) - Lovely console emulator package for Windows.
+- [CodeShellManager](https://github.com/umage-ai/CodeShellManager) - A GPU-rendered, cross-platform terminal in Rust for running many AI coding agents (Claude Code, Codex, Gemini CLI) and shells side by side, with local, SSH and WSL sessions and full-text search across all output. [https://umage.ai/products/code-shell-manager/](https://umage.ai/products/code-shell-manager/)
 - [ConEmu](https://github.com/Maximus5/ConEmu) - Customizable Windows terminal with tabs, splits, quake-style, hotkeys and more.
 - [Console](https://sourceforge.net/projects/console/) - Console is a Windows console window enhancement.
 - [ConsoleZ](https://github.com/cbucher/console) - Windows console window enhancement. It is a fork of Console project.
