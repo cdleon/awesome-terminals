@@ -156,6 +156,7 @@ Terminal Emulators
 - [wsltty](https://github.com/mintty/wsltty) - Mintty as a terminal for Bash on Ubuntu on Windows / WSL. It has the look and feel of PuTTY
 - [Yaw](https://yaw.sh) - A cross-platform terminal with built-in file editor, SSH client, connection manager, and AI assistant.
 - [Yetty](https://github.com/zokrezyl/yetty) - New generation terminal with remote graphics, remote GUI, rich scrolling buffer, plots, diagrams, etc.
+- [YTS Terminal Manager](https://yts-hub.com/terminal-manager.html) - SSH, Telnet, serial, SFTP and RDP client for network engineers, with a remote file editor, an AI assistant (cloud or local models), Python automation and built-in TFTP, Syslog, DHCP and other servers.
 - [ZOC](https://www.emtec.com/zoc/index.html) - SSH Client and Terminal Emulator for macOS and Windows
 
 ## Shells
