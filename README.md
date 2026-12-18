@@ -23,6 +23,7 @@ Terminal Emulators
 - [Yetty](https://github.com/zokrezyl/yetty) - New generation terminal with remote graphics, remote GUI, rich scrolling buffer, plots, diagrams, etc.
 
 ### Linux
+- [aiopsterm](https://github.com/TangGee/aiopsterm) - An open-source cross-platform operations terminal with SSH/bastion management, dual-pane SFTP, agentless remote-SSH AI troubleshooting, a multi-agent coding inbox (Claude Code, Codex, Antigravity, Kimi Code, OpenCode), and remote IM control. [https://aiopsterm.com](https://aiopsterm.com)
 - [Alacritty](https://github.com/jwilm/alacritty) - A cross-platform, GPU-accelerated terminal emulator.
 - [Alef](https://github.com/almodhfer/alef-term) - An Arabic-first terminal emulator written in Rust: joined letters, right-to-left layout and mixed Arabic/English lines rendered correctly, with GPU acceleration.
 - [Bobcat](https://github.com/ismail-yilmaz/Bobcat) - A modern, feature-rich, cross-platform terminal emulator built with U++ framework.
@@ -76,6 +77,7 @@ Terminal Emulators
 - [zt](https://github.com/midasdf/zt) - A minimal, ultra-fast terminal emulator written in Zig. 1,382 MB/s throughput, 3.5ms startup, 4.3MB RSS. Supports fbdev and X11 backends with 59K+ embedded glyphs.
 
 ### macOS
+- [aiopsterm](https://github.com/TangGee/aiopsterm) - An open-source cross-platform operations terminal with SSH/bastion management, dual-pane SFTP, agentless remote-SSH AI troubleshooting, a multi-agent coding inbox (Claude Code, Codex, Antigravity, Kimi Code, OpenCode), and remote IM control. [https://aiopsterm.com](https://aiopsterm.com)
 - [Alacritty](https://github.com/jwilm/alacritty) - A cross-platform, GPU-accelerated terminal emulator.
 - [Alef](https://github.com/almodhfer/alef-term) - An Arabic-first terminal emulator written in Rust: joined letters, right-to-left layout and mixed Arabic/English lines rendered correctly, with GPU acceleration.
 - [Bobcat](https://github.com/ismail-yilmaz/Bobcat) - A modern, feature-rich, cross-platform terminal emulator built with U++ framework.
@@ -130,6 +132,7 @@ Terminal Emulators
 
 ### Windows
 - [AbsoluteTelnet/SSH](https://www.celestialsoftware.net/) - Commercial Windows SSH, SFTP, Telnet, serial, and terminal emulation client with smart-card authentication, SSH certificates, and Unicode support.
+- [aiopsterm](https://github.com/TangGee/aiopsterm) - An open-source cross-platform operations terminal with SSH/bastion management, dual-pane SFTP, agentless remote-SSH AI troubleshooting, a multi-agent coding inbox (Claude Code, Codex, Antigravity, Kimi Code, OpenCode), and remote IM control. [https://aiopsterm.com](https://aiopsterm.com)
 - [Alacritty](https://github.com/jwilm/alacritty) - A cross-platform, GPU-accelerated terminal emulator.
 - [Bobcat](https://github.com/ismail-yilmaz/Bobcat) - A modern, feature-rich, cross-platform terminal emulator built with U++ framework.
 - [Cmder](https://github.com/cmderdev/cmder) - Lovely console emulator package for Windows.
