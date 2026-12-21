@@ -295,6 +295,7 @@ Terminal Emulators
  - [git-stats](https://github.com/IonicaBizau/git-stats) - 🍀 Local git statistics including GitHub-like contributions calendars.
  - [gtop](https://github.com/aksakalli/gtop) - System monitoring dashboard for terminal.
  - [hn](https://github.com/rafaelrinaldi/hn-cli) - 📰 CLI to browse Hacker News.
+ - [Maestro Ad Watch](https://github.com/timkeeeeeen/maestro-ad-watch#run-locally) - Compare two samples of a company’s LinkedIn or Meta ads from the [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) and export the changes as CSV.
  - [moro](https://github.com/albacoretuna/moro) - Simple CLI tool for tracking work hours [https://moro.js.org/](https://moro.js.org/)
  - [nativefier](https://github.com/jiahaog/nativefier) -  Make any web page a desktop application.
  - [overloop-cli](https://github.com/sortlist/overloop-cli) - AI-powered outbound engine. Source contacts, run multi-channel campaigns (email + LinkedIn), and manage conversations. JSON output.
