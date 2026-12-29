@@ -317,6 +317,7 @@ Terminal Emulators
  - [zx](https://github.com/google/zx) - A tool for writing better scripts
 ### PowerShell
  - [commando-vm](https://github.com/fireeye/commando-vm) - Complete Mandiant Offensive VM (Commando VM), a fully customizable Windows-based pentesting virtual machine distribution. commandovm@fireeye.com. [https://www.fireeye.com/blog/threat-research/2019/08/commando-vm-customization-containers-kali.html](https://www.fireeye.com/blog/threat-research/2019/08/commando-vm-customization-containers-kali.html)
+ - [TerminalStyles](https://github.com/fcreme/TerminalStyles) - Preview and switch terminal color schemes in the current tab while keeping your own prompt.
 ### Python
  - [asciinema](https://github.com/asciinema/asciinema) - Terminal session recorder 📹 [https://asciinema.org](https://asciinema.org)
  - [bashhub](https://github.com/rcaloras/bashhub-client) - Bash history in the cloud. Indexed and searchable. [https://bashhub.com](https://bashhub.com)
