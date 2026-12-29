@@ -236,6 +236,7 @@ Terminal Emulators
  - [comcast](https://github.com/tylertreat/comcast) - Simulating shitty network connections so you can build better systems.
  - [croc](https://github.com/schollz/croc) - Easily and securely send things from one computer to another 🐊 📦.
  - [curlie](https://github.com/rs/curlie) - The power of curl, the ease of use of httpie. [https://curlie.io/](https://curlie.io/)
+ - [datapuppy](https://github.com/mdijkstra-oss/datapuppy) - Datadog-style log explorer. Pipe in JSON logs from anywhere and search them live, with autocomplete, charts and tabs.
  - [devd](https://github.com/cortesi/devd) - A local webserver for developers.
  - [direnv](https://github.com/direnv/direnv) - unclutter your .profile. [http://direnv.net](http://direnv.net)
  - [dive](https://github.com/wagoodman/dive) - A tool for exploring each layer in a docker image.
